@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Growth Studio | GHINOVA</title>
+<meta name="description" content="Plan Instagram Reels, research content, organize creator collaborations and track organic audience growth with GHINOVA.">
+<link rel="canonical" href="https://ghinwafakih.github.io/ghinova/growth-studio/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to studio</a>
+<header class="topbar">
+  <a class="brand" href="../"><span class="brand-mark">G</span><span>GHIN<span class="violet">OVA</span></span></a>
+  <div class="top-path"><span>Creator tools</span><span class="separator">/</span><strong>Growth Studio</strong></div>
+  <a class="back" href="../">Back to GHINOVA</a>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-title">Your workspace</div>
+    <nav class="tabs" aria-label="Growth Studio tools">
+      <button data-tab="overview" aria-current="page"><span class="nav-icon" aria-hidden="true">▦</span> Overview</button>
+      <button data-tab="planner"><span class="nav-icon" aria-hidden="true">✎</span> Reel Planner</button>
+      <button data-tab="research"><span class="nav-icon" aria-hidden="true">⌕</span> Trend Research</button>
+      <button data-tab="collab"><span class="nav-icon" aria-hidden="true">◎</span> Collaborations</button>
+      <button data-tab="insights"><span class="nav-icon" aria-hidden="true">↗</span> Growth Tracker</button>
+    </nav>
+    <div class="side-note"><span class="smallcaps">ORGANIC GROWTH</span><p>Build an audience that cares about your content.</p><a href="https://business.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram for Business</a></div>
+  </aside>
+  <main id="app">
+    <div class="page-head">
+      <div><span class="smallcaps">GHINOVA CREATOR TOOLS</span><h1>Growth Studio</h1><p>Make better Reels. Find your audience. Measure what works.</p></div>
+      <span class="local-badge"><span class="status-dot"></span> Browser-local workspace</span>
+    </div>
+    <section id="overview" class="panel" aria-labelledby="overview-title">
+      <div class="hero-card">
+        <div><span class="hero-tag">YOUR CREATOR WORKFLOW</span><h2 id="overview-title">Grow with content,<br>not fake followers.</h2><p>Turn your niche and audience into a focused content plan, compare real posts and build meaningful creator partnerships.</p><button class="hero-button" data-go="planner">Create a Reel plan</button></div>
+        <div class="hero-visual" aria-hidden="true"><div class="mock-window"><div class="mock-top"><span></span><span></span><span></span></div><div class="mock-label">Audience growth</div><div class="mock-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="mock-line"></div><div class="mock-line short"></div></div><div class="float-card"><strong>Content + consistency</strong><span>Research · Plan · Improve</span></div></div>
+      </div>
+      <div class="stat-grid">
+        <article class="stat"><span>Followers · latest entry</span><strong id="dash-followers">—</strong><small id="dash-change">Add an Instagram snapshot</small></article>
+        <article class="stat"><span>Saved research</span><strong id="dash-research">0</strong><small>Posts in your research board</small></article>
+        <article class="stat"><span>Creator leads</span><strong id="dash-collabs">0</strong><small>Potential partnerships</small></article>
+      </div>
+      <div class="section-title"><h2>Set your creator profile</h2><p>Used to tailor your drafts and research prompts.</p></div>
+      <form id="profile-form" class="card form-grid">
+        <label>Instagram handle<input id="handle" maxlength="40" placeholder="@your_handle" autocomplete="off"></label>
+        <label>Content niche<input id="niche" maxlength="120" required placeholder="e.g. AI agents and automation"></label>
+        <label>Target audience<input id="audience" maxlength="160" required placeholder="e.g. beginners and developers"></label>
+        <label>Content language<select id="language"><option>English</option><option>French</option><option>Lebanese Arabic</option><option>Arabic</option><option>Mixed English and Arabic</option></select></label>
+        <label>Growth objective<select id="goal"><option>Attract relevant followers</option><option>Increase saves and shares</option><option>Drive profile visits</option><option>Increase creator collaborations</option></select></label>
+        <label>Weekly posting capacity<select id="frequency"><option value="3">3 Reels / week</option><option value="5">5 Reels / week</option><option value="7">7 Reels / week</option></select></label>
+        <div class="form-actions full"><button class="btn primary">Save profile</button><span id="profile-status" role="status"></span></div>
+      </form>
+      <div class="section-title"><h2>Start with one action</h2></div>
+      <div class="quick-grid">
+        <button data-go="research" class="quick"><span class="tool-icon">⌕</span><strong>Research what works</strong><span>Collect public examples and compare performance.</span></button>
+        <button data-go="collab" class="quick"><span class="tool-icon">◎</span><strong>Find creator partners</strong><span>Build a shortlist and prepare personalized outreach.</span></button>
+        <button data-go="insights" class="quick"><span class="tool-icon">↗</span><strong>Measure your growth</strong><span>Use actual Instagram Insights data to review progress.</span></button>
+      </div>
+    </section>
+    <section id="planner" class="panel" hidden aria-labelledby="planner-title">
+      <div class="section-title"><h2 id="planner-title">Reel &amp; content planner</h2><p>Build an editable starting point, then refine it with your preferred AI assistant.</p></div>
+      <div class="card form-grid"><label class="full">Reel topic<input id="topic" maxlength="180" placeholder="e.g. Build your first Telegram AI agent"></label>
+      <label>Format<select id="format"><option value="tutorial">Step-by-step tutorial</option><option value="mistake">Common mistake</option><option value="comparison">Comparison</option><option value="demo">Live demo / results</option></select></label><label>Length<select id="duration"><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select></label>
+      <div class="form-actions full"><button id="generate" class="btn primary">Generate draft</button><button id="weekly" class="btn secondary">Plan my week</button></div><p class="note full">Drafts are generated from built-in templates, not a connected language model. The AI prompt below can be used in ChatGPT to personalize the writing and language.</p></div>
+      <div class="section-title inline"><div><h2>Editable draft</h2><p id="draft-meta">Your draft will appear here.</p></div><button class="btn secondary" data-copy="draft">Copy draft</button></div>
+      <textarea id="draft" class="editor" rows="14" placeholder="Your hook, shot list, script outline and caption"></textarea>
+      <div class="section-title inline"><div><h2>AI refinement prompt</h2><p>Copy this into an AI assistant to generate a full, natural script.</p></div><button class="btn secondary" data-copy="ai-prompt">Copy AI prompt</button></div>
+      <textarea id="ai-prompt" class="editor" rows="7" readonly placeholder="Generate a draft or weekly plan first."></textarea>
+      <a class="btn link-button" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a>
+    </section>
+    <section id="research" class="panel" hidden aria-labelledby="research-title">
+      <div class="section-title"><h2 id="research-title">Trend &amp; competitor research</h2><p>Research current public content yourself, record the evidence and identify reusable formats — not copied scripts.</p></div>
+      <div class="card search-card"><label>Search topic<input id="search-topic" placeholder="Your niche or keyword" maxlength="150"></label><div class="form-actions"><button class="btn primary" id="open-instagram">Search Instagram</button><button class="btn secondary" id="open-trends">Open Google Trends</button></div><p class="note">These open external search tools. GHINOVA does not scrape Instagram or claim real-time trend data.</p></div>
+      <div class="section-title"><h2>Save a public Reel</h2></div>
+      <form id="research-form" class="card form-grid">
+        <label>Creator / account<input name="creator" required maxlength="70" placeholder="@creator"></label><label>Public Reel URL<input name="url" type="url" required placeholder="https://www.instagram.com/reel/…"></label>
+        <label>Views (optional)<input name="views" type="number" min="0" max="100000000000" step="1" placeholder="e.g. 12000"></label><label>Followers (optional)<input name="followers" type="number" min="0" max="10000000000" step="1" placeholder="e.g. 3000"></label>
+        <label class="full">What made it effective?<textarea name="notes" rows="3" maxlength="1200" required placeholder="Hook, pacing, editing style, useful takeaway…"></textarea></label><div class="form-actions full"><button class="btn primary">Save example</button></div>
+      </form>
+      <div class="section-title inline"><div><h2>Research board</h2><p>Views ÷ followers is a rough reach comparison, not an engagement rate.</p></div><button class="btn secondary" id="research-prompt">Copy AI analysis prompt</button></div>
+      <div id="research-list" class="list" aria-live="polite"></div>
+    </section>
+    <section id="collab" class="panel" hidden aria-labelledby="collab-title">
+      <div class="section-title"><h2 id="collab-title">Creator collaborations</h2><p>Find relevant accounts, prepare a personal pitch and track responses. Nothing is sent automatically.</p></div>
+      <div class="card search-card"><div class="form-actions"><a class="btn primary" href="https://www.instagram.com/explore/" target="_blank" rel="noopener noreferrer">Explore Instagram</a><a class="btn secondary" href="https://collabstr.com/" target="_blank" rel="noopener noreferrer">Find creators on Collabstr</a></div></div>
+      <form id="collab-form" class="card form-grid spaced">
+        <label>Creator handle<input name="handle" maxlength="50" required placeholder="@creator"></label><label>Creator niche<input name="niche" maxlength="120" required placeholder="e.g. AI tools for beginners"></label>
+        <label class="full">Personal detail or shared interest<textarea name="detail" maxlength="500" rows="2" required placeholder="What specifically did you like about their content?"></textarea></label>
+        <label class="full">Collaboration idea<input name="idea" maxlength="200" required placeholder="e.g. 30-second joint Reel comparing two tools"></label>
+        <div class="form-actions full"><button class="btn primary">Save creator &amp; draft pitch</button></div>
+      </form>
+      <div class="section-title"><h2>Outreach board</h2><p>Update each lead after you contact them yourself.</p></div><div id="collab-list" class="list" aria-live="polite"></div>
+    </section>
+    <section id="insights" class="panel" hidden aria-labelledby="insights-title">
+      <div class="section-title"><h2 id="insights-title">Growth tracker</h2><p>Enter numbers from Instagram Insights for comparable reporting periods. No fabricated analytics.</p></div>
+      <div class="stat-grid"><article class="stat"><span>Current followers</span><strong id="metric-followers">—</strong><small>Latest saved entry</small></article><article class="stat"><span>Follower change</span><strong id="metric-change">—</strong><small>Compared with previous entry</small></article><article class="stat"><span>Interactions / reach</span><strong id="metric-engagement">—</strong><small>Latest reporting period</small></article></div>
+      <div class="card chart-card"><h3>Follower history</h3><canvas id="growth-chart" height="235" role="img" aria-label="Follower history chart"></canvas><p class="note" id="chart-note">Save at least two snapshots to see a trend.</p></div>
+      <div class="section-title"><h2>Add a snapshot</h2><p>Use the same period length for reach, interactions and profile visits.</p></div>
+      <form id="metrics-form" class="card form-grid">
+        <label>Period end date<input type="date" name="date" required></label><label>Reporting period<select name="period"><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option></select></label>
+        <label>Followers<input type="number" name="followers" min="0" max="10000000000" step="1" required></label><label>Accounts reached<input type="number" name="reach" min="0" max="100000000000" step="1" required></label><label>Content interactions<input type="number" name="interactions" min="0" max="100000000000" step="1" required></label><label>Profile visits (optional)<input type="number" name="visits" min="0" max="100000000000" step="1"></label>
+        <div class="form-actions full"><button class="btn primary">Save snapshot</button></div>
+      </form>
+      <div class="section-title inline"><div><h2>History</h2><p id="insight-tip">Your personalized review will appear after you save data.</p></div><button class="btn secondary" id="csv">Export CSV</button></div><div id="metrics-list" class="list"></div>
+      <div class="section-title"><h2>Review with AI</h2></div><button class="btn secondary" id="insight-prompt">Copy growth review prompt</button>
+    </section>
+    <footer class="studio-footer"><span>GHINOVA · Growth Studio</span><div><button id="backup" class="text-button">Export workspace</button><button id="reset" class="text-button">Clear local data</button></div></footer>
+    <div class="privacy-note">Your entries stay in this browser, not on a server. Exports are downloaded to your device. No Instagram credentials are needed.</div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
