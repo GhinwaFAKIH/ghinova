@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Private AI Growth Assistant | GHINOVA</title><link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script></head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<header><a class="brand" href="https://ghinwafakih.github.io/ghinova/growth-studio/"><b>✦</b> GHIN<span>OVA</span></a><div class="right"><span class="private">Private creator workspace</span><a href="https://ghinwafakih.github.io/ghinova/growth-studio/">Back to Growth Studio</a></div></header>
+<main id="main">
+<section class="hero"><div><p class="eyebrow">GHINOVA / GROWTH STUDIO</p><h1>Your AI growth assistant.</h1><p>Get content ideas and practical growth recommendations using your creator profile and real Instagram data.</p></div><div class="hero-mark" aria-hidden="true"><div class="mark-core">G</div><div class="orbit"></div><div class="orbit second"></div><span class="orb one"></span><span class="orb two"></span><span class="orb three"></span></div></section>
+<div class="connection-grid">
+<article class="connection"><div><span class="eyebrow">AI ENGINE</span><h2>Gemini Flash Lite</h2><p id="ai-status">Checking AI configuration…</p></div><span id="ai-badge" class="badge pending">Checking</span></article>
+<article class="connection"><div><span class="eyebrow">INSTAGRAM</span><h2 id="ig-name">Official Meta API</h2><p id="ig-status">Checking connection…</p></div><span id="ig-badge" class="badge pending">Checking</span></article>
+</div>
+<div class="columns">
+<section class="card"><div class="card-head"><div><h2>Instagram performance</h2><p>Last 7 completed UTC days for account insights. Post counts are lifetime where available.</p></div><button id="sync" class="button secondary">Sync Instagram</button></div>
+<div id="setup" class="setup" hidden><h3>Connect your professional account</h3><p>Authorize a Creator or Business account using Instagram API with Instagram Login. Generate an Instagram User access token with basic and insights permissions, then store it as a secret named <code>INSTAGRAM_ACCESS_TOKEN</code> in the Vercel project and redeploy. Never paste a token into the public website or chat.</p><div class="row"><a class="button secondary" href="https://developers.facebook.com/apps/" target="_blank" rel="noopener noreferrer">Meta developer apps</a><a class="button secondary" href="https://vercel.com/ghinova/ghinova-growth-assistant/settings/environment-variables" target="_blank" rel="noopener noreferrer">Vercel secret settings</a></div></div>
+<div id="metric-grid" class="metric-grid"><div class="metric"><span>Followers</span><strong id="followers">—</strong></div><div class="metric"><span>Reach</span><strong id="reach">—</strong></div><div class="metric"><span>Views</span><strong id="views">—</strong></div><div class="metric"><span>Interactions</span><strong id="interactions">—</strong></div></div>
+<p class="small" id="metric-period">No live data loaded.</p><div id="ig-warning" class="warning" hidden></div><h3>Recent content</h3><div id="posts" class="posts"><p class="empty">Sync your Instagram account to view real content performance.</p></div>
+</section>
+<section class="card strategist"><div class="card-head"><div><h2>AI content strategist</h2><p>Customize the plan for your actual audience.</p></div></div>
+<form id="strategy-form">
+<label>Content niche<input id="niche" required maxlength="180" value="AI agents, automation and practical AI tools"></label>
+<label>Target audience<input id="audience" required maxlength="200" value="AI beginners, students, developers and creators"></label>
+<label>Growth objective<select id="goal"><option>Attract relevant followers</option><option>Increase saves and shares</option><option>Drive profile visits</option><option>Build creator partnerships</option></select></label>
+<label>Language<select id="language"><option>English</option><option>Mixed English and Lebanese Arabic</option><option>French</option><option>Lebanese Arabic</option><option>Arabic</option></select></label>
+<label>What should AI create?<select id="mode"><option value="week">7-day content plan</option><option value="reel">Full Reel script and editing plan</option><option value="analysis">Instagram performance analysis</option></select></label>
+<label>Topic (required for Reel script)<input id="topic" maxlength="300" placeholder="e.g. Build a Telegram AI agent"></label>
+<label class="check"><input type="checkbox" id="include-ig"><span>Use live Instagram performance in the AI request<span class="small">Sends only account counts, available insights and recent post captions, dates and likes/comments to the AI provider. No access tokens or messages.</span></span></label>
+<button id="generate" class="button primary" type="submit">Generate with AI</button><p class="small">AI calls use the Vercel project credit budget. Nothing is published automatically.</p>
+</form></section>
+</div>
+<section class="card result"><div class="card-head"><div><h2>Your recommendations</h2><p id="result-meta">Generate a plan to see your results here.</p></div><button class="button secondary" id="copy" disabled>Copy plan</button></div><pre id="result-text" tabindex="0">Your plan will appear here.</pre><p class="warning" id="result-error" hidden></p></section>
+<footer><span>GHINOVA · private AI workspace</span><span>Read-only Instagram integration · No follower automation</span></footer>
+</main><div id="toast" role="status"></div></body></html>
